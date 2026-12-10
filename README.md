@@ -26,14 +26,16 @@ No necesitas descargar nada en tu ordenador local. Para empezar a trabajar:
 
 ## 🛠️ Requisitos locales (Opcional)
 
-Si prefieres ejecutar este proyecto de forma local en tu ordenador en lugar de Google Colab, necesitarás tener instalado Python 3 y las siguientes librerías científicas:
+Si prefieres ejecutar este proyecto de forma local en tu ordenador en lugar de Google Colab, necesitarás tener instalado Python 3 y las librerías científicas listadas en `requirements.txt`:
 
 ```bash
-pip install numpy matplotlib pandas seaborn ipywidgets scipy sympy
+git clone https://github.com/nietootein/nirma.git
+cd nirma
+pip install -r requirements.txt
 ```
-Y abrir el cuaderno con tu entorno de Jupyter habitual:
+Y abrir los cuadernos de la carpeta `notebooks/` con tu entorno de Jupyter habitual:
 ```bash
-jupyter notebook Problemas_Interaccion.ipynb
+jupyter notebook notebooks/
 ```
 
 ---
